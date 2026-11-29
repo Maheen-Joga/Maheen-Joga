@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Maheen Joga — BSc Computer Science, GISMA Berlin" src="assets/header-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+<img alt="Maheen Joga — BSc Computer Science, GISMA Berlin" src="assets/header-light.svg">
 </picture>
 
 <br>
@@ -48,6 +48,59 @@ integration with LLM providers.
 
 <sub>`Python` · `NLP` · `schema validation`</sub>
 
+### [SAP Event Bridge](https://github.com/Maheen-Joga/sap-event-bridge) · cloud integration
+
+Ingests SAP purchase order events and routes them to **S3 and DynamoDB** via Lambda. Duplicate
+events are rejected with a conditional write; malformed ones go to a dead-letter queue and
+are still archived for review. Infrastructure is defined in CloudFormation. 62-test suite,
+mock SAP source included, not yet deployed to production.
+
+<sub>`Python` · `AWS Lambda` · `S3` · `DynamoDB` · `CloudFormation` · `pytest`</sub>
+
+### [ArbZG Shift Check](https://github.com/Maheen-Joga/arbzg-shift-check) · HR compliance
+
+Validates work rosters against the German Working Hours Act (**§ 5, § 6, § 9, § 11 ArbZG**):
+11-hour rest periods, daily hour limits, break requirements, Sunday and night-work rules.
+Covers all 16 German state public holiday calendars. 126 tests. Ships a not-legal-advice
+disclaimer by design.
+
+<sub>`Python` · `pytest` · `labour law`</sub>
+
+### [dsgvo-audit](https://github.com/Maheen-Joga/dsgvo-audit) · GDPR scanner
+
+Static scanner for GDPR/DSGVO problems in HTML and Python projects. Fourteen rules: Google
+Fonts loaded from Google's CDN, trackers without consent tooling, embeds that fire on page
+load, plain-HTTP form targets, and more. Runs as a Claude skill or as a standalone CLI.
+Each finding cites the relevant court decision or article.
+
+<sub>`Python` · `Claude skill` · `static analysis`</sub>
+
+### [share-safe](https://github.com/Maheen-Joga/share-safe) · log redactor
+
+Masks secrets and personal data before logs leave a machine. Catches GitHub tokens,
+passwords in connection strings, email addresses, and IP addresses with pattern rules, and
+marks each redaction by category so reviewers know what was removed. Zero dependencies,
+runs as a Claude skill.
+
+<sub>`Python` · `Claude skill`</sub>
+
+### [lebenslauf](https://github.com/Maheen-Joga/lebenslauf) · German bureaucracy toolkit
+
+Calculates the Widerspruch deadline for a German Bescheid. Applies the **four-day
+delivery rule** (in force since 2025), shifts weekends to Monday, and knows which public
+holidays apply in each of the 16 states. Also drafts formal letters to DIN 5008 via a
+Claude skill.
+
+<sub>`Python` · `Claude skill` · `German law`</sub>
+
+### [Gomoku Agent](https://github.com/Maheen-Joga/gomoku-engine) · game AI
+
+A five-in-a-row agent written for a university AI tournament. Scores positions with a
+heuristic that weighs line length and open ends, plays on a 9 × 9 board, and runs fully
+in the browser as part of the portfolio site.
+
+<sub>`Python` · `heuristic search` · `game AI`</sub>
+
 ### [B205 Messenger](https://github.com/Maheen-Joga/Message-application) · multi-threaded TCP chat
 
 A client/server messenger on a **custom wire protocol** — an 8-byte length prefix framing a
@@ -78,9 +131,9 @@ within billed amounts at the database layer rather than in application code.
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Python, R, MySQL, Flask, SQLite, TCP sockets, LaTeX, Git" src="assets/stack-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+<img alt="Python, R, MySQL, Flask, SQLite, TCP sockets, LaTeX, Git" src="assets/stack-light.svg">
 </picture>
 
 <br>
