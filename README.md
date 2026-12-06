@@ -21,6 +21,17 @@ helped.
 
 ## Selected work
 
+### [sap-aws-sync](https://github.com/Maheen-Joga/sap-aws-sync) · SAP S/4HANA to AWS · *in progress*
+
+Syncs business partner master data from the **SAP S/4HANA OData V2** API into AWS the way
+production integrations have to: server-driven paging, retries that honour Retry-After, delta
+loads with a watermark that only moves after a full successful run, data-quality checks, and
+**versioned conditional writes** to DynamoDB so an old record never overwrites a newer one. Raw
+pages are archived to S3. Deploys with Terraform and GitHub OIDC, no stored AWS keys. Built in
+public, including a real delta-load bug and its fix.
+
+<sub>`Python` · `SAP OData` · `AWS Lambda` · `S3` · `DynamoDB` · `Terraform` · `GitHub Actions`</sub>
+
 ### [VaultKey](https://github.com/Maheen-Joga/vaultkey) · encrypted password manager
 
 Credentials are stored as **AES-256-GCM** ciphertext with a fresh 96-bit IV per value, and keys
@@ -84,14 +95,22 @@ runs as a Claude skill.
 
 <sub>`Python` · `Claude skill`</sub>
 
-### [lebenslauf](https://github.com/Maheen-Joga/lebenslauf) · German bureaucracy toolkit
+### [lebenslauf](https://github.com/Maheen-Joga/lebenslauf) · German CV and cover letter
 
-Calculates the Widerspruch deadline for a German Bescheid. Applies the **four-day
-delivery rule** (in force since 2025), shifts weekends to Monday, and knows which public
-holidays apply in each of the 16 states. Also drafts formal letters to DIN 5008 via a
-Claude skill.
+Builds a German Lebenslauf and matching Anschreiben from one JSON file: tabular, newest first,
+CEFR language levels, availability at the top for Werkstudent roles. Checks what recruiters
+check, compares the CV with a job ad, and converts foreign grades with the **modified Bavarian
+formula**. 67 tests, no dependencies, runs as a Claude skill or a CLI.
 
-<sub>`Python` · `Claude skill` · `German law`</sub>
+<sub>`Python` · `Claude skill` · `pytest`</sub>
+
+### [mietvertrag-check](https://github.com/Maheen-Joga/mietvertrag-check) · rental contract checker
+
+Reads a German lease and flags clauses courts have struck down: fixed renovation schedules,
+deposits above three months' rent, oversized small-repair caps, blanket pet bans. **27 rules**,
+each quoting the clause and citing the BGH ruling or BGB section, in English or German. 73 tests.
+
+<sub>`Python` · `Claude skill` · `German tenancy law`</sub>
 
 ### [Gomoku Agent](https://github.com/Maheen-Joga/gomoku-engine) · game AI
 
@@ -140,8 +159,9 @@ within billed amounts at the database layer rather than in application code.
 
 ## Currently
 
-Working toward cloud and enterprise data architecture in the German market — **SAP Business
-Data Cloud** certified, AWS next. German at B1 and climbing.
+Building **sap-aws-sync**, an SAP S/4HANA to AWS integration, toward cloud and integration work
+in the German market. **SAP Business Data Cloud** certified. Open to Werkstudent roles in Berlin
+and an internship from March 2027. German at B1 and climbing.
 
 <br>
 
