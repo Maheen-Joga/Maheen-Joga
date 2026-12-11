@@ -12,7 +12,7 @@ where correctness is checkable rather than aesthetic — key derivation, protoco
 schema normalisation — and I try to take things end to end instead of stopping at a demo.
 
 Alongside my studies I work as an **HR Assistant at an Amazon fulfilment centre**, where I
-received an Innovation Award for a LEAN process improvement and a set of ergonomic
+received an Innovation Pin for a LEAN process improvement and a set of ergonomic
 proposals. Operations work has made me better at the unglamorous half of engineering:
 writing a process down so somebody else can run it, and checking whether a change actually
 helped.
