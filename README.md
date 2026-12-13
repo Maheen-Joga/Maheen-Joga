@@ -1,15 +1,21 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-<img alt="Maheen Joga — BSc Computer Science, GISMA Berlin" src="assets/header-light.svg">
+<img alt="Maheen Joga — BSc Computer Science, GISMA Berlin, SAP BDC certified. SAP S/4HANA integration, AWS, data pipelines" src="assets/header-light.svg">
 </picture>
 
 <br>
 
+**Looking for** · Werkstudent roles in Berlin now · internship from March 2027 · junior cloud and SAP integration roles<br>
+**Focus** · SAP S/4HANA integration · AWS (Lambda, S3, DynamoDB, Terraform) · data pipelines · Python and SQL<br>
+**Certified** · SAP Business Data Cloud<br>
+**Contact** · [maheenger06@gmail.com](mailto:maheenger06@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maheenjoga) · [Portfolio](https://maheen-joga.github.io)
+
 I'm a computer science undergraduate in Berlin, working through a degree that runs from
 networks and databases into cryptography and applied statistics. I'm drawn to problems
-where correctness is checkable rather than aesthetic — key derivation, protocol framing,
-schema normalisation — and I try to take things end to end instead of stopping at a demo.
+where correctness is checkable rather than aesthetic — an integration that never overwrites a
+newer record, a schema that can't hold bad data, a key derivation that's actually right — and I
+try to take things end to end instead of stopping at a demo.
 
 Alongside my studies I work as an **HR Assistant at an Amazon fulfilment centre**, where I
 received an Innovation Pin for a LEAN process improvement and a set of ergonomic
@@ -19,7 +25,7 @@ helped.
 
 <br>
 
-## Selected work
+## Featured work
 
 ### [sap-aws-sync](https://github.com/Maheen-Joga/sap-aws-sync) · SAP S/4HANA to AWS · *live*
 
@@ -33,6 +39,15 @@ and fixes included.
 
 <sub>`Python` · `SAP OData` · `AWS Lambda` · `S3` · `DynamoDB` · `Terraform` · `GitHub Actions`</sub>
 
+### [SAP Event Bridge](https://github.com/Maheen-Joga/sap-event-bridge) · cloud integration
+
+Ingests SAP purchase order events and routes them to **S3 and DynamoDB** via Lambda. Duplicate
+events are rejected with a conditional write; malformed ones go to a dead-letter queue and
+are still archived for review. Infrastructure is defined in CloudFormation. 62-test suite,
+mock SAP source included, not yet deployed to production.
+
+<sub>`Python` · `AWS Lambda` · `S3` · `DynamoDB` · `CloudFormation` · `pytest`</sub>
+
 ### [VaultKey](https://github.com/Maheen-Joga/vaultkey) · encrypted password manager
 
 Credentials are stored as **AES-256-GCM** ciphertext with a fresh 96-bit IV per value, and keys
@@ -44,31 +59,6 @@ Deriving the key from the login password is the next change.
 
 <sub>`Python` · `Flask` · `cryptography` · `bcrypt` · `pytest` · `GitHub Actions`</sub>
 
-### [Warehouse Slotting Optimizer](https://github.com/Maheen-Joga/warehouse-slotting-optimizer) · operations research
-
-Models warehouse aisle layouts and calculates pick-walk distances using **return and s-shape
-routing**. Built with Python's standard library — zero external dependencies. Designed to
-compare slotting policies and backtest against demand forecasts.
-
-<sub>`Python` · `algorithms` · `operations research`</sub>
-
-### [WortZug Kit](https://github.com/Maheen-Joga/wortzug-kit) · structured German translation
-
-A Python package that outputs **formal and colloquial** German variants alongside a word-by-word
-lexicon. Strict schema validation ensures every result is machine-parseable. Built for
-integration with LLM providers.
-
-<sub>`Python` · `NLP` · `schema validation`</sub>
-
-### [SAP Event Bridge](https://github.com/Maheen-Joga/sap-event-bridge) · cloud integration
-
-Ingests SAP purchase order events and routes them to **S3 and DynamoDB** via Lambda. Duplicate
-events are rejected with a conditional write; malformed ones go to a dead-letter queue and
-are still archived for review. Infrastructure is defined in CloudFormation. 62-test suite,
-mock SAP source included, not yet deployed to production.
-
-<sub>`Python` · `AWS Lambda` · `S3` · `DynamoDB` · `CloudFormation` · `pytest`</sub>
-
 ### [ArbZG Shift Check](https://github.com/Maheen-Joga/arbzg-shift-check) · HR compliance
 
 Validates work rosters against the German Working Hours Act (**§ 5, § 6, § 9, § 11 ArbZG**):
@@ -77,6 +67,14 @@ Covers all 16 German state public holiday calendars. 126 tests. Ships a not-lega
 disclaimer by design.
 
 <sub>`Python` · `pytest` · `labour law`</sub>
+
+### [Warehouse Slotting Optimizer](https://github.com/Maheen-Joga/warehouse-slotting-optimizer) · operations research
+
+Models warehouse aisle layouts and calculates pick-walk distances using **return and s-shape
+routing**. Built with Python's standard library — zero external dependencies. Designed to
+compare slotting policies and backtest against demand forecasts.
+
+<sub>`Python` · `algorithms` · `operations research`</sub>
 
 ### [dsgvo-audit](https://github.com/Maheen-Joga/dsgvo-audit) · GDPR scanner
 
@@ -87,64 +85,20 @@ Each finding cites the relevant court decision or article.
 
 <sub>`Python` · `Claude skill` · `static analysis`</sub>
 
-### [share-safe](https://github.com/Maheen-Joga/share-safe) · log redactor
+<details>
+<summary><b>More projects</b> (9)</summary>
 
-Masks secrets and personal data before logs leave a machine. Catches GitHub tokens,
-passwords in connection strings, email addresses, and IP addresses with pattern rules, and
-marks each redaction by category so reviewers know what was removed. Zero dependencies,
-runs as a Claude skill.
+- **[share-safe](https://github.com/Maheen-Joga/share-safe)** · masks secrets and personal data in logs before they're shared
+- **[lebenslauf](https://github.com/Maheen-Joga/lebenslauf)** · German CV and cover letter from one JSON file, with a grade converter
+- **[mietvertrag-check](https://github.com/Maheen-Joga/mietvertrag-check)** · flags rental contract clauses German courts have struck down
+- **[WortZug Kit](https://github.com/Maheen-Joga/wortzug-kit)** · structured German translation with formal and colloquial variants
+- **[B205 Messenger](https://github.com/Maheen-Joga/Message-application)** · multi-threaded TCP chat on a custom length-prefixed protocol
+- **[Employee Attrition Analysis](https://github.com/Maheen-Joga/Employee-Attribution)** · which factors predict attrition, with documented test selection, in R
+- **[Clinic Management System](https://github.com/Maheen-Joga/Clinic-Management-System-DB)** · 3NF MySQL schema with integrity enforced in the database
+- **[german-letters](https://github.com/Maheen-Joga/german-letters)** · formal German letters laid out to DIN 5008, with the deadline worked out
+- **Gomoku Agent** · five-in-a-row agent for a university AI tournament (code not public yet, [play it on my site](https://maheen-joga.github.io/#work))
 
-<sub>`Python` · `Claude skill`</sub>
-
-### [lebenslauf](https://github.com/Maheen-Joga/lebenslauf) · German CV and cover letter
-
-Builds a German Lebenslauf and matching Anschreiben from one JSON file: tabular, newest first,
-CEFR language levels, availability at the top for Werkstudent roles. Checks what recruiters
-check, compares the CV with a job ad, and converts foreign grades with the **modified Bavarian
-formula**. 67 tests, no dependencies, runs as a Claude skill or a CLI.
-
-<sub>`Python` · `Claude skill` · `pytest`</sub>
-
-### [mietvertrag-check](https://github.com/Maheen-Joga/mietvertrag-check) · rental contract checker
-
-Reads a German lease and flags clauses courts have struck down: fixed renovation schedules,
-deposits above three months' rent, oversized small-repair caps, blanket pet bans. **27 rules**,
-each quoting the clause and citing the BGH ruling or BGB section, in English or German. 73 tests.
-
-<sub>`Python` · `Claude skill` · `German tenancy law`</sub>
-
-### [Gomoku Agent](https://github.com/Maheen-Joga/gomoku-engine) · game AI
-
-A five-in-a-row agent written for a university AI tournament. Scores positions with a
-heuristic that weighs line length and open ends, plays on a 9 × 9 board, and runs fully
-in the browser as part of the portfolio site.
-
-<sub>`Python` · `heuristic search` · `game AI`</sub>
-
-### [B205 Messenger](https://github.com/Maheen-Joga/Message-application) · multi-threaded TCP chat
-
-A client/server messenger on a **custom wire protocol** — an 8-byte length prefix framing a
-UTF-8 JSON envelope over TCP. Group rooms, presence tracking, offline delivery and file
-transfer, with a threaded server and SQLite persistence. Standard library only, no
-third-party packages.
-
-<sub>`Python` · `sockets` · `SQLite` · `Tkinter`</sub>
-
-### [Employee Attrition Analysis](https://github.com/Maheen-Joga/Employee-Attribution) · applied statistics
-
-Which factors actually predict attrition. The interesting part is test selection: chi-square
-for the categorical pairing, **Mann-Whitney U** once income failed normality, Welch's t-test
-where variances diverged — with the assumption checks documented rather than assumed.
-
-<sub>`R`</sub>
-
-### [Clinic Management System](https://github.com/Maheen-Joga/Clinic-Management-System-DB) · relational design
-
-An outpatient clinic schema in **3NF**: 11 tables, ICD-10 coded diagnoses, two M:N bridge
-tables, a circular FK resolved post-creation, and a cross-column CHECK keeping paid amounts
-within billed amounts at the database layer rather than in application code.
-
-<sub>`MySQL 8.0`</sub>
+</details>
 
 <br>
 
@@ -153,7 +107,7 @@ within billed amounts at the database layer rather than in application code.
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-<img alt="Python, R, MySQL, Flask, SQLite, TCP sockets, LaTeX, Git" src="assets/stack-light.svg">
+<img alt="Python, SQL, AWS Lambda, S3, DynamoDB, Terraform, SAP S/4HANA OData, GitHub Actions, Flask, pytest, R, Git" src="assets/stack-light.svg">
 </picture>
 
 <br>
