@@ -21,14 +21,15 @@ helped.
 
 ## Selected work
 
-### [sap-aws-sync](https://github.com/Maheen-Joga/sap-aws-sync) · SAP S/4HANA to AWS · *in progress*
+### [sap-aws-sync](https://github.com/Maheen-Joga/sap-aws-sync) · SAP S/4HANA to AWS · *live*
 
 Syncs business partner master data from the **SAP S/4HANA OData V2** API into AWS the way
 production integrations have to: server-driven paging, retries that honour Retry-After, delta
 loads with a watermark that only moves after a full successful run, data-quality checks, and
 **versioned conditional writes** to DynamoDB so an old record never overwrites a newer one. Raw
-pages are archived to S3. Deploys with Terraform and GitHub OIDC, no stored AWS keys. Built in
-public, including a real delta-load bug and its fix.
+pages are archived to S3. Deploys with Terraform and GitHub OIDC, no stored AWS keys. Running on AWS
+every six hours; the first live run loaded 7,695 business partners. Built in public, real bugs
+and fixes included.
 
 <sub>`Python` · `SAP OData` · `AWS Lambda` · `S3` · `DynamoDB` · `Terraform` · `GitHub Actions`</sub>
 
