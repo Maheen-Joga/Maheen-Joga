@@ -39,6 +39,28 @@ and fixes included.
 
 <sub>`Python` · `SAP OData` · `AWS Lambda` · `S3` · `DynamoDB` · `Terraform` · `GitHub Actions`</sub>
 
+### [cap-procurement-service](https://github.com/Maheen-Joga/cap-procurement-service) · SAP CAP on BTP
+
+Purchase requisition approvals as a side-by-side SAP extension on the **SAP Cloud Application
+Programming Model**. An **OData V4** service prices requisitions on the server and routes them by
+amount to an Approver or a Director. **Segregation of duties** stops anyone approving their own
+spend, status changes use **optimistic concurrency** so two approvers can't both win, and every
+step is written to an audit trail. Suppliers are imported from the S/4HANA **API_BUSINESS_PARTNER**
+in pages, and partners blocked in S/4HANA can't be ordered from. 20 tests in CI.
+
+<sub>`SAP CAP` · `CDS` · `OData V4` · `Node.js` · `S/4HANA API` · `GitHub Actions`</sub>
+
+### [s4-order-analytics](https://github.com/Maheen-Joga/s4-order-analytics) · order-to-cash data pipeline
+
+Turns S/4HANA sales orders, deliveries and invoices into the KPIs a sales operations team watches:
+on-time delivery, days from order to cash, unbilled backlog. **dbt** models on **DuckDB** deduplicate
+delta loads, parse OData `/Date()/` values, count an item as delivered only when every partial
+delivery is in, and leave cancelled invoices out. **36 data tests** run on every build, one of them
+flagging orders whose header total disagrees with their items. Synthetic data in S/4HANA format,
+plus an extractor for the SAP API sandbox.
+
+<sub>`dbt` · `DuckDB` · `SQL` · `Python` · `data quality` · `GitHub Actions`</sub>
+
 ### [SAP Event Bridge](https://github.com/Maheen-Joga/sap-event-bridge) · cloud integration
 
 Ingests SAP purchase order events and routes them to **S3 and DynamoDB** via Lambda. Duplicate
@@ -76,18 +98,10 @@ compare slotting policies and backtest against demand forecasts.
 
 <sub>`Python` · `algorithms` · `operations research`</sub>
 
-### [dsgvo-audit](https://github.com/Maheen-Joga/dsgvo-audit) · GDPR scanner
-
-Static scanner for GDPR/DSGVO problems in HTML and Python projects. Fourteen rules: Google
-Fonts loaded from Google's CDN, trackers without consent tooling, embeds that fire on page
-load, plain-HTTP form targets, and more. Runs as a Claude skill or as a standalone CLI.
-Each finding cites the relevant court decision or article.
-
-<sub>`Python` · `Claude skill` · `static analysis`</sub>
-
 <details>
-<summary><b>More projects</b> (9)</summary>
+<summary><b>More projects</b> (10)</summary>
 
+- **[dsgvo-audit](https://github.com/Maheen-Joga/dsgvo-audit)** · GDPR scanner for websites and Python projects, 14 rules, each citing the law or ruling
 - **[share-safe](https://github.com/Maheen-Joga/share-safe)** · masks secrets and personal data in logs before they're shared
 - **[lebenslauf](https://github.com/Maheen-Joga/lebenslauf)** · German CV and cover letter from one JSON file, with a grade converter
 - **[mietvertrag-check](https://github.com/Maheen-Joga/mietvertrag-check)** · flags rental contract clauses German courts have struck down
@@ -107,15 +121,15 @@ Each finding cites the relevant court decision or article.
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-<img alt="Python, SQL, AWS Lambda, S3, DynamoDB, Terraform, SAP S/4HANA OData, GitHub Actions, Flask, pytest, R, Git" src="assets/stack-light.svg">
+<img alt="Python, SQL, AWS Lambda, S3, DynamoDB, Terraform, SAP S/4HANA OData, SAP CAP, Node.js, dbt, DuckDB, GitHub Actions, Flask, pytest" src="assets/stack-light.svg">
 </picture>
 
 <br>
 
 ## Currently
 
-Building **sap-aws-sync**, an SAP S/4HANA to AWS integration, toward cloud and integration work
-in the German market. **SAP Business Data Cloud** certified. Open to Werkstudent roles in Berlin
+Running **sap-aws-sync** live on AWS, and extending **cap-procurement-service** and
+**s4-order-analytics**, toward cloud, SAP integration and data work in the German market. **SAP Business Data Cloud** certified. Open to Werkstudent roles in Berlin
 and an internship from March 2027. German at B1 and climbing.
 
 <br>
