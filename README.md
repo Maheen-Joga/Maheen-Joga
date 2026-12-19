@@ -99,12 +99,13 @@ compare slotting policies and backtest against demand forecasts.
 <sub>`Python` · `algorithms` · `operations research`</sub>
 
 <details>
-<summary><b>More projects</b> (10)</summary>
+<summary><b>More projects</b> (11)</summary>
 
 - **[dsgvo-audit](https://github.com/Maheen-Joga/dsgvo-audit)** · GDPR scanner for websites and Python projects, 14 rules, each citing the law or ruling
 - **[share-safe](https://github.com/Maheen-Joga/share-safe)** · masks secrets and personal data in logs before they're shared
 - **[lebenslauf](https://github.com/Maheen-Joga/lebenslauf)** · German CV and cover letter from one JSON file, with a grade converter
 - **[mietvertrag-check](https://github.com/Maheen-Joga/mietvertrag-check)** · flags rental contract clauses German courts have struck down
+- **[nebenkosten-check](https://github.com/Maheen-Joga/nebenkosten-check)** · checks a German service-charge statement: deadlines, costs a landlord may not pass on, wrong sums *(in progress)*
 - **[WortZug Kit](https://github.com/Maheen-Joga/wortzug-kit)** · structured German translation with formal and colloquial variants
 - **[B205 Messenger](https://github.com/Maheen-Joga/Message-application)** · multi-threaded TCP chat on a custom length-prefixed protocol
 - **[Employee Attrition Analysis](https://github.com/Maheen-Joga/Employee-Attribution)** · which factors predict attrition, with documented test selection, in R
